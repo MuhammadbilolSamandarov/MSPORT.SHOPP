@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const form=document.getElementById('contactForm');if(form)form.addEventListener('submit',e=>{e.preventDefault();document.getElementById('formMsg').textContent='Rahmat! Demo xabaringiz qabul qilindi.';form.reset()})});

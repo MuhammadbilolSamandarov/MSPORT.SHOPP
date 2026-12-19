@@ -1,0 +1,17 @@
+const FOOTBALL_PRODUCTS=[
+{id:1,title:'Nike Mercurial Vapor',category:'boots',label:'Futbol butsasi',price:890000,rating:4.9,image:'https://contents.mediadecathlon.com/p2517612/k%24e527d52e3ca9f2be6a4f2045b17ed92b/adult-firm-ground-football-boots-clr-burgundyslashorange.jpg'},
+{id:2,title:'Adidas Predator',category:'boots',label:'Futbol butsasi',price:950000,rating:4.8,image:'https://www.prodirectsport.us/cdn/shop/files/1048953_main.jpg?v=1772057715&width=800'},
+{id:3,title:'FIFA Pro Match Ball',category:'balls',label:'Futbol to‘pi',price:420000,rating:4.9,image:'https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=800&q=85'},
+{id:4,title:'Classic Match Ball',category:'balls',label:'Futbol to‘pi',price:560000,rating:4.8,image:'https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=800&q=85'},
+{id:5,title:'Home Football Jersey',category:'kits',label:'Futbol formasi',price:350000,rating:4.7,image:'https://images.media.io/ai-effects/ecommerce-football-shirt-flatlay.png'},
+{id:6,title:'Training Kit Set',category:'kits',label:'Futbol formasi',price:490000,rating:4.8,image:'https://images.media.io/ai-effects/ecommerce-football-shirt-flatlay.png'},
+{id:7,title:'Goalkeeper Gloves Pro',category:'gloves',label:'Darvozabon qo‘lqopi',price:280000,rating:4.8,image:'https://n1gloves.com/10753-large_default/goalkeeper-gloves-ares-20-blue-ugt-ii.jpg'},
+{id:8,title:'Grip Football Socks',category:'accessories',label:'Futbol getrasi',price:95000,rating:4.6,image:'https://deployfootball.com/cdn/shop/files/Deploy-Grip-Socks_Yellow.jpg?v=1776127621'},
+{id:9,title:'Shin Guards & Socks',category:'accessories',label:'Himoya shinasi',price:145000,rating:4.7,image:'https://i5.walmartimages.com/asr/fd04cb61-85c6-4179-8651-8ba8c023b6a0.fc9681971105dbb5600e5d86c53e1a87.jpeg?odnBg=FFFFFF&odnHeight=612&odnWidth=612'},
+{id:10,title:'Training Cones Set',category:'training',label:'Mashg‘ulot jihozi',price:120000,rating:4.6,image:'https://i5.walmartimages.com/asr/1b8d66d5-1855-4c74-9e9e-4b42394498f7_1.af01cd3e3a07816081dbd35c111febd7.jpeg'},
+{id:11,title:'Football Backpack',category:'accessories',label:'Futbol sumkasi',price:310000,rating:4.7,image:'https://www.goloni.com/cdn/shop/files/2_a4c1b9d1-65d9-4d3c-a0dd-f808f00efc89.jpg?v=1750909869&width=1946'},
+{id:12,title:'Portable Training Goal',category:'training',label:'Mashg‘ulot jihozi',price:680000,rating:4.8,image:'https://i5.walmartimages.com/asr/1b8d66d5-1855-4c74-9e9e-4b42394498f7_1.af01cd3e3a07816081dbd35c111febd7.jpeg'}
+];
+document.addEventListener('DOMContentLoaded',()=>{if(window.AOS)AOS.init({duration:700,once:true});const b=document.getElementById('menuBtn'),n=document.getElementById('nav');if(b&&n)b.onclick=()=>{n.classList.toggle('open');b.textContent=n.classList.contains('open')?'✕':'☰'};});
+function money(n){return new Intl.NumberFormat('uz-UZ').format(n)+' so‘m'}
+function card(p,i=0){return `<article class="product-card" data-aos="fade-up" data-aos-delay="${(i%4)*60}"><div class="product-visual"><img src="${p.image}" alt="${p.title}" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=800&q=85'"></div><div class="product-info"><span class="tag">${p.label}</span><h3>${p.title}</h3><div class="product-foot"><span class="price">${money(p.price)}</span><span class="rating">★ ${p.rating}</span></div></div></article>`}

@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('homeProducts');if(el)el.innerHTML=FOOTBALL_PRODUCTS.slice(0,4).map(card).join('');if(window.AOS)AOS.refresh();});
